@@ -1,5 +1,14 @@
 module Main (main) where
 
+import Data.Time ( formatTime, getZonedTime )
+import qualified Lib
+
 main :: IO ()
 main = do
-  putStrLn "make world to create X11 world ... 🍺"
+  putStrLn "\n -- make world to create X11 world ... 🍺"
+  getZonedTime >>= putStrLn . formatTime Lib.jpLocale Lib.jpTimeFormat
+  line <- Lib.oneLineEntry
+  case line of
+    Nothing -> putStrLn "No input received."
+    Just input -> putStrLn $ "You entered: " ++ input
+
