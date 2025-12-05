@@ -1,0 +1,5 @@
+:{
+replicateM 3 $ do
+  ans <- runInputT defaultSettings $ getInputLineWithInitial ">> " (" 本田", "")
+  return ans
+:}

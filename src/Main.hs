@@ -1,7 +1,7 @@
 module Main (main) where
 
 import Data.Time ( formatTime, getZonedTime )
-import qualified Lib
+import qualified Utils
 
 main :: IO ()
 main = do
