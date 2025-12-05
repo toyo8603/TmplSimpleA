@@ -1,7 +1,8 @@
-module Utils (loop, jpLocale, jpTimeFormat, oneLineEntry) where
+module Snippets (loop, jpLocale, jpTimeFormat, oneLineEntry) where
 
 import Data.Time ( defaultTimeLocale, TimeLocale(wDays) )
 import System.Console.Haskeline
+import System.Random
 
 loop :: Int -> IO [(Int, Int)]
 loop n = loop' [] n 1
