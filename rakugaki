@@ -1,5 +1,71 @@
-:{
-replicateM 3 $ do
-  ans <- runInputT defaultSettings $ getInputLineWithInitial ">> " (" 本田", "")
-  return ans
-:}
+git show --stat
+git show --name-status
+git show .
+git show d5b54ee
+git show d5b54ee:src/Main.hs
+git show HEAD:src/Main.hs
+git show --source HEAD src/Main.hs
+git show --oneline
+git show --oneline HEAD
+git log
+git show fdc08fd:src/Main.hs
+git restore --source=fdc08fd src/Main.hs
+git log --oneline
+git restore --source=fdc08fd src/Main.hs
+git show fdc08fd:src/Main.hs
+git show fdc08fd:src/Main.hs > tmp/ Main.hs
+git log --oneline
+git show --oneline HEAD
+git show HEAD
+git show HEAD:src/Main.hs
+git status
+git add .
+git status
+git add .
+git status
+git commit -m "** lib/Utils.hs modified **"
+git status
+stack build
+git rm src/Lib.hs
+git status
+git mv lib/Utils.hs lib/Snippts.hs
+head lib/Snippts.hs
+git mv lib/Snippts.hs lib/Snippets.hs
+git status
+git commit -m "** rename & delete **"
+git status
+git add .
+git commit -m "** src/Main etc **"
+git show --name-status
+git show --name-only
+git log --oneline
+git show HEAD:src/Main.hs
+git diff HEAD:src/Main.hs
+git diff src/Main.hs
+git diff HEAD HEAD^
+git diff HEAD HEAD^ src/Main.hs
+git diff HEAD^ HEAD src/Main.hs
+git show HEAD^:src/Main.hs
+
+🍺 <honda@gold>...haskell/newOne/TmplSimple (git)-[master]-
+$ git show --name-only HEAD^
+commit a923004ea367bf78aff6b4f362d8edb37150dd2d
+Author: toyo8603 <toyo8603@gmail.com>
+Date:   Fri Dec 5 16:15:29 2025 +0900
+
+    ** rename & delete **
+
+lib/Snippets.hs
+src/Lib.hs
+
+🍺 <honda@gold>...haskell/newOne/TmplSimple (git)-[master]-
+$ git show --name-only HEAD^^
+commit 2816db805a5ba2f6509357ef491ddfb674cb97a4
+Author: toyo8603 <toyo8603@gmail.com>
+Date:   Fri Dec 5 15:46:25 2025 +0900
+
+    ** lib/Utils.hs modified **
+
+lib/Utils.hs
+rakugaki
+src/Main.hs
